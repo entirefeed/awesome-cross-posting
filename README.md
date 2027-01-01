@@ -38,7 +38,7 @@ The numbers and sources are in [What each platform's API allows](#what-each-plat
 
 ## The list
 
-Stars and last push were read from the GitHub API on **25 December 2026**. "Last push" is the date of the newest push to any branch. A licence marked with * is read from the repository's licence file, because GitHub does not report it as a standard licence.
+Stars and last push were read from the GitHub API on **1 January 2027**. "Last push" is the date of the newest push to any branch. A licence marked with * is read from the repository's licence file, because GitHub does not report it as a standard licence.
 
 We did not run these tools for this list. The entries are described from each project's README, setup files and repository data. If a description is wrong, please open an issue.
 
@@ -48,12 +48,12 @@ An app with a calendar: you connect accounts, write a post once, pick the platfo
 
 | Tool | What it does | Licence | Stars | Last push |
 |---|---|---|---|---|
-| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Scheduler with a calendar, team members, an API and an MCP server for AI agents; its README shows Instagram, YouTube, TikTok, Facebook, LinkedIn, Pinterest, Threads, X, Reddit, Bluesky, Mastodon, Discord and Slack among its channels. Self-hosted, you register every platform app yourself, and you run Postgres, Redis and storage for it. | AGPL-3.0 | 44.5k | 2026-12-23 |
-| [inovector/mixpost](https://github.com/inovector/mixpost) | Mixpost Lite, the open-source edition, schedules and publishes to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server. Instagram, TikTok, YouTube, LinkedIn, Pinterest, Threads and Google Business are only in Mixpost Pro, a separate edition that comes with a one-time licence. | AGPL-3.0 | 4.1k | 2026-12-18 |
-| [brightbeanxyz/brightbean-studio](https://github.com/brightbeanxyz/brightbean-studio) | Scheduler with approvals, comment and DM inboxes and insights; its README table lists publishing to Facebook, Instagram, LinkedIn, TikTok, YouTube, Pinterest, Threads, Bluesky, Google Business Profile, Mastodon and DEV.to, with setup steps for each platform app. First published in March 2026 and has no tagged releases yet. | AGPL-3.0 | 2.8k | 2026-12-17 |
-| [trypostit/trypost](https://github.com/trypostit/trypost) | Scheduler with a composer, calendar, REST API and MCP server; its README lists Instagram, TikTok, LinkedIn, X, YouTube, Facebook, Threads, Bluesky, Pinterest, Mastodon, Google Business, Telegram and Discord. Its setup file asks for your own TikTok and Meta app keys and notes that some Meta permissions need Meta's approval first. | AGPL-3.0 | 1.7k | 2026-12-23 |
-| [getopenpost/openpost](https://github.com/getopenpost/openpost) | Creates, adapts and schedules posts, hosted or self-hosted; its README links setup guides for Instagram, Facebook Pages, LinkedIn, X, TikTok, YouTube, Threads, Pinterest, Bluesky, Mastodon, Pixelfed, PeerTube, Lemmy and more. It also offers a third-party connector that links many networks with one key instead of your own apps, so choose the native setup if you want no one else in the path. | AGPL-3.0 | 1.3k | 2026-12-24 |
-| [cogsend/cogsend](https://github.com/cogsend/cogsend) | Scheduler that runs on your own Cloudflare account; its README lists Mastodon, Bluesky, Telegram, LinkedIn, Threads, Instagram, Facebook, YouTube and X. No TikTok, Cloudflare's R2 storage needs a payment method on file even on the free plan, and the project was first published in September 2026. | MIT | 320 | 2026-12-24 |
+| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | Scheduler with a calendar, team members, an API and an MCP server for AI agents; its README shows Instagram, YouTube, TikTok, Facebook, LinkedIn, Pinterest, Threads, X, Reddit, Bluesky, Mastodon, Discord and Slack among its channels. Self-hosted, you register every platform app yourself, and you run Postgres, Redis and storage for it. | AGPL-3.0 | 44.9k | 2027-01-01 |
+| [inovector/mixpost](https://github.com/inovector/mixpost) | Mixpost Lite, the open-source edition, schedules and publishes to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server. Instagram, TikTok, YouTube, LinkedIn, Pinterest, Threads and Google Business are only in Mixpost Pro, a separate edition that comes with a one-time licence. | AGPL-3.0 | 4.1k | 2026-12-30 |
+| [brightbeanxyz/brightbean-studio](https://github.com/brightbeanxyz/brightbean-studio) | Scheduler with approvals, comment and DM inboxes and insights; its README table lists publishing to Facebook, Instagram, LinkedIn, TikTok, YouTube, Pinterest, Threads, Bluesky, Google Business Profile, Mastodon and DEV.to, with setup steps for each platform app. First published in March 2026 and has no tagged releases yet. | AGPL-3.0 | 2.8k | 2026-12-31 |
+| [trypostit/trypost](https://github.com/trypostit/trypost) | Scheduler with a composer, calendar, REST API and MCP server; its README lists Instagram, TikTok, LinkedIn, X, YouTube, Facebook, Threads, Bluesky, Pinterest, Mastodon, Google Business, Telegram and Discord. Its setup file asks for your own TikTok and Meta app keys and notes that some Meta permissions need Meta's approval first. | AGPL-3.0 | 1.8k | 2026-12-31 |
+| [getopenpost/openpost](https://github.com/getopenpost/openpost) | Creates, adapts and schedules posts, hosted or self-hosted; its README links setup guides for Instagram, Facebook Pages, LinkedIn, X, TikTok, YouTube, Threads, Pinterest, Bluesky, Mastodon, Pixelfed, PeerTube, Lemmy and more. It also offers a third-party connector that links many networks with one key instead of your own apps, so choose the native setup if you want no one else in the path. | AGPL-3.0 | 1.3k | 2026-12-31 |
+| [cogsend/cogsend](https://github.com/cogsend/cogsend) | Scheduler that runs on your own Cloudflare account; its README lists Mastodon, Bluesky, Telegram, LinkedIn, Threads, Instagram, Facebook, YouTube and X. No TikTok, Cloudflare's R2 storage needs a payment method on file even on the free plan, and the project was first published in September 2026. | MIT | 324 | 2026-12-24 |
 
 ### Workflow builders
 
@@ -61,8 +61,8 @@ Pick these when posting is one step in a longer job, for example "when a clip is
 
 | Tool | What it does | Licence | Stars | Last push |
 |---|---|---|---|---|
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | Self-hostable workflow builder whose built-in nodes include YouTube video upload, the Facebook Graph API, LinkedIn, X, Reddit, Telegram and Discord; other platform APIs can be called with its HTTP Request node. Its Sustainable Use License is not an open-source licence: it lets you use and change n8n only for your own internal business purposes or for non-commercial and personal use. | Sustainable Use* | 215.5k | 2026-12-25 |
-| [activepieces/activepieces](https://github.com/activepieces/activepieces) | Self-hostable workflow builder with pieces for Instagram Business publishing, Facebook Pages video posts, LinkedIn, Pinterest, X, Bluesky and Mastodon. Its YouTube piece has no upload action today, and code in its enterprise folders is under a separate commercial licence. | MIT* | 26.3k | 2026-12-24 |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | Self-hostable workflow builder whose built-in nodes include YouTube video upload, the Facebook Graph API, LinkedIn, X, Reddit, Telegram and Discord; other platform APIs can be called with its HTTP Request node. Its Sustainable Use License is not an open-source licence: it lets you use and change n8n only for your own internal business purposes or for non-commercial and personal use. | Sustainable Use* | 216.2k | 2027-01-01 |
+| [activepieces/activepieces](https://github.com/activepieces/activepieces) | Self-hostable workflow builder with pieces for Instagram Business publishing, Facebook Pages video posts, LinkedIn, Pinterest, X, Bluesky and Mastodon. Its YouTube piece has no upload action today, and code in its enterprise folders is under a separate commercial licence. | MIT* | 26.4k | 2027-01-01 |
 
 ### Scripts and libraries
 
@@ -70,11 +70,11 @@ For a pipeline of your own: a cron job, a CI step or a small service.
 
 | Tool | What it does | Licence | Stars | Last push |
 |---|---|---|---|---|
-| [porjo/youtubeuploader](https://github.com/porjo/youtubeuploader) | Command-line YouTube uploader written in Go; one command sets the file, title, description, tags, thumbnail and privacy through the YouTube Data API. YouTube only, and you create the Google Cloud OAuth credentials yourself. | Apache-2.0 | 904 | 2026-12-15 |
-| [humanwhocodes/crosspost](https://github.com/humanwhocodes/crosspost) | JavaScript library that posts the same message to Bluesky, Mastodon, X, LinkedIn, Discord, Telegram, Slack, dev.to and Nostr, each through that service's API with your own tokens. Text and up to four images per post; its README describes no video support. | Apache-2.0 | 583 | 2026-12-21 |
-| [MarshalX/atproto](https://github.com/MarshalX/atproto) | Python SDK for the AT Protocol, the API behind Bluesky; its client has `send_post`, `send_images` and `send_video`. Bluesky only. | MIT | 664 | 2026-12-25 |
-| [bluesky-social/atproto](https://github.com/bluesky-social/atproto) | Bluesky's own TypeScript packages for the AT Protocol. Its README points new code to the `@atproto/lex` SDK and says the older `@atproto/api` client still exists. A large monorepo, of which a poster needs only one SDK package. | MIT OR Apache-2.0* | 9.8k | 2026-12-24 |
-| [halcy/Mastodon.py](https://github.com/halcy/Mastodon.py) | Python wrapper for the Mastodon API that posts statuses and uploads media to any Mastodon server. Mastodon only. | MIT | 958 | 2026-11-23 |
+| [porjo/youtubeuploader](https://github.com/porjo/youtubeuploader) | Command-line YouTube uploader written in Go; one command sets the file, title, description, tags, thumbnail and privacy through the YouTube Data API. YouTube only, and you create the Google Cloud OAuth credentials yourself. | Apache-2.0 | 908 | 2026-12-15 |
+| [humanwhocodes/crosspost](https://github.com/humanwhocodes/crosspost) | JavaScript library that posts the same message to Bluesky, Mastodon, X, LinkedIn, Discord, Telegram, Slack, dev.to and Nostr, each through that service's API with your own tokens. Text and up to four images per post; its README describes no video support. | Apache-2.0 | 584 | 2026-12-21 |
+| [MarshalX/atproto](https://github.com/MarshalX/atproto) | Python SDK for the AT Protocol, the API behind Bluesky; its client has `send_post`, `send_images` and `send_video`. Bluesky only. | MIT | 663 | 2026-12-28 |
+| [bluesky-social/atproto](https://github.com/bluesky-social/atproto) | Bluesky's own TypeScript packages for the AT Protocol. Its README points new code to the `@atproto/lex` SDK and says the older `@atproto/api` client still exists. A large monorepo, of which a poster needs only one SDK package. | MIT OR Apache-2.0* | 9.8k | 2026-12-30 |
+| [halcy/Mastodon.py](https://github.com/halcy/Mastodon.py) | Python wrapper for the Mastodon API that posts statuses and uploads media to any Mastodon server. Mastodon only. | MIT | 959 | 2026-11-23 |
 
 ### Crossposters between open networks
 
@@ -82,9 +82,9 @@ These copy what you post on one network to another. They suit text and image pos
 
 | Tool | What it does | Licence | Stars | Last push |
 |---|---|---|---|---|
-| [snarfed/bridgy](https://github.com/snarfed/bridgy) | Connects your own website to social media: it cross-posts from your site and brings likes, reposts and replies back to it. Built for people who publish on their own site first, not a video scheduler. | CC0-1.0 | 852 | 2026-12-24 |
+| [snarfed/bridgy](https://github.com/snarfed/bridgy) | Connects your own website to social media: it cross-posts from your site and brings likes, reposts and replies back to it. Built for people who publish on their own site first, not a video scheduler. | CC0-1.0 | 853 | 2026-12-30 |
 | [thilobillerbeck/skymoth](https://github.com/thilobillerbeck/skymoth) | Service that reposts your Mastodon posts to Bluesky at a regular interval, with text, threads and images with alt text. One direction only, Mastodon to Bluesky. | AGPL-3.0 | 72 | 2026-06-02 |
-| [aitorres/barkr](https://github.com/aitorres/barkr) | Python tool that keeps posts in sync between Mastodon, Bluesky, Telegram, Discord, RSS, webhooks and X, where X is write-only through the X API v2. A small project with one main author. | AGPL-3.0 | 15 | 2026-12-07 |
+| [aitorres/barkr](https://github.com/aitorres/barkr) | Python tool that keeps posts in sync between Mastodon, Bluesky, Telegram, Discord, RSS, webhooks and X, where X is write-only through the X API v2. A small project with one main author. | AGPL-3.0 | 15 | 2027-01-01 |
 
 ## What each platform's API allows
 
